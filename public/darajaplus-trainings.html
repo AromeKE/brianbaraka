@@ -182,6 +182,14 @@
   .outcome .o-num{font-family:Poppins,sans-serif;font-weight:900;font-size:13px;color:var(--muted)}
   .outcome b{font-family:Poppins,sans-serif;font-weight:800;font-size:17px;letter-spacing:-0.01em}
   .outcome span:last-child{color:var(--muted);font-size:14px}
+  .steps{display:grid;gap:14px;margin:8px 0 20px}
+  .step{display:flex;gap:16px;align-items:flex-start;background:#fff;border:var(--b);border-radius:20px;padding:16px 18px;box-shadow:4px 4px 0 var(--ink)}
+  .step .s-num{flex:none;display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--red);color:#fff;border:var(--b);font-family:Poppins,sans-serif;font-weight:900}
+  .step b{display:block;font-family:Poppins,sans-serif;font-weight:800;font-size:17px}
+  .step span:last-child{color:var(--muted)}
+  .two-col{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+  .two-col .card{margin:0}
+  .two-col .card:first-child{border-top:8px solid var(--blue)} .two-col .card:last-child{border-top:8px solid var(--red)}
 </style>
 </head>
 <body>
@@ -1099,7 +1107,6 @@ function home(){
     <span class="eyebrow">Daraja Plus internal training</span>
     <h1>Welcome, <span class="hl">Kareen and Doreen</span><span class="dot">.</span></h1>
     <p class="lede">This training will help you run better reports for Daraja Plus clients. You will learn how to pull clean numbers from Meta, Google Ads and GA4, understand what those numbers are telling you, and turn them into clear recommendations a client can say yes to.</p>
-    <p class="intro">Each lesson takes about 10 minutes to read before we meet. We then work through it together on real client accounts. Doreen leads on pulling and preparing the data. Kareen leads on reading the story and presenting it to clients.</p>
     <div class="outcomes">
       <div class="outcome"><span class="o-num">01</span><b>Pull clean reports</b><span>The right numbers, from the right place, every week.</span></div>
       <div class="outcome"><span class="o-num">02</span><b>Explain what changed</b><span>Find out why results went up or down, in plain words.</span></div>
@@ -1107,15 +1114,44 @@ function home(){
     </div>
     ${L ? `<div class="progress-strip"><div><b>${esc(L.name)}</b>, you have passed <b>${passed} of ${LESSONS.length}</b> lessons.</div><div class="bar"><span style="width:${passed / LESSONS.length * 100}%"></span></div></div>` : ''}
 
-    <div class="card">
-      <h3 style="margin-top:0">How to use this site</h3>
-      <ol>
-        <li><b>Before each session:</b> read the lesson and the 5 points to remember (about 10 minutes).</li>
-        <li><b>In the session:</b> we work through it together on real accounts.</li>
-        <li><b>After the session:</b> do the homework, then take the quiz. Use the downloads at work.</li>
-      </ol>
-      <p style="margin:0">Each quiz has <b>10 case studies</b>, from easy to hard. The pass mark is <b>${CONFIG.PASS_MARK}%</b>. You see the reasoning after every answer, and you can retake it as often as you like. Your first attempt is the one that counts most.</p>
+    <h2 id="start">Start here: how this training works</h2>
+    <div class="steps">
+      <div class="step"><span class="s-num">1</span><div><b>Before each session</b><span>Read the lesson and its 5 points to remember. It takes about 10 minutes. You can also download the notes to read offline.</span></div></div>
+      <div class="step"><span class="s-num">2</span><div><b>In the session</b><span>We work through the lesson together on live Daraja Plus client accounts. Each session is one hour.</span></div></div>
+      <div class="step"><span class="s-num">3</span><div><b>After the session</b><span>Do your homework task before the next session, then take the quiz at the bottom of the lesson page.</span></div></div>
     </div>
+
+    <div class="two-col">
+      <div class="card">
+        <div class="kicker" style="color:var(--blue)">Doreen</div>
+        <h3 style="margin-top:4px">You prepare the numbers</h3>
+        <p style="margin:0">You pull and prepare the data before each session. Your homework is about building reports, calculating the numbers and finding out what changed.</p>
+      </div>
+      <div class="card">
+        <div class="kicker">Kareen</div>
+        <h3 style="margin-top:4px">You lead the story</h3>
+        <p style="margin:0">You read what the numbers mean and lead the client conversation. Your homework is about reviewing the work, making decisions and presenting to clients.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3 style="margin-top:0">How the quizzes work</h3>
+      <ol style="margin:0">
+        <li>Each quiz has <b>10 questions</b>: 3 easy, 4 medium and 3 hard.</li>
+        <li>When the quiz asks who is taking it, <b>tap your name</b>.</li>
+        <li>After each answer you see the correct answer and why.</li>
+        <li>The pass mark is <b>${CONFIG.PASS_MARK}%</b>. You can retake as often as you like, but your <b>first attempt</b> shows what you really know, so take it seriously.</li>
+        <li>When you finish, <b>screenshot your results card</b> and send it to Brian.</li>
+      </ol>
+    </div>
+
+    <div class="card">
+      <h3 style="margin-top:0">Using the downloads</h3>
+      <p>Every lesson has notes (PDF) and at least one Excel tool you can use on real client accounts. In the Excel tools, <b>only type into the yellow cells</b>. Everything else calculates for you. Keep the one page cheat sheet open while you work.</p>
+      <p style="margin:0">This is internal training for the Daraja Plus team. Please keep the link and the materials within the team.</p>
+    </div>
+
+    <div class="tip"><strong>For our first session</strong>Read Lesson 1 before Tuesday 8 December at 12pm, and each bring one recent client report you felt did not tell a clear story. We will use it as our working example.</div>
 
     <h2>Your 6 lessons</h2>
     <div class="grid">${cards}</div>
