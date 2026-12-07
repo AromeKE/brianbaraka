@@ -83,7 +83,8 @@
   .homework .card{margin:0}
   .homework .card:first-child{border-top:8px solid var(--blue)}
   .homework .card:last-child{border-top:8px solid var(--red)}
-  .homework h3{margin-top:0}
+  .homework h3{margin:6px 0 8px}
+  .homework .card:first-child .kicker{color:var(--blue)}
 
   /* quiz */
   .quiz-intro{margin-top:56px;background:var(--ink);color:#fff;border-radius:26px;padding:26px 26px 20px;box-shadow:6px 6px 0 var(--red)}
@@ -247,6 +248,8 @@ CPL = 20,000 ÷ 80 = <b>KES 250</b></div>
 <div class="tip"><strong>Remember</strong>If tracking is wrong, every number after it is wrong. Five minutes checking tracking saves hours of wrong conclusions.</div>
 `,
   homework: {
+    aeTask: "Calculate the core metrics by hand",
+    mgrTask: "Name one client's real goal and metric",
     ae: "Pick one live campaign. Pull last week's spend, impressions, clicks and results, then calculate CPM, CTR, CPC, CVR and CPA by hand. Check your answers against the platform columns.",
     mgr: "Pick one client. Write one sentence: what is this client's real business goal, and which single metric best shows it? Bring it to the next session."
   }
@@ -311,6 +314,8 @@ CPL = 20,000 ÷ 80 = <b>KES 250</b></div>
 </ul>
 `,
   homework: {
+    aeTask: "Build a one page weekly report",
+    mgrTask: "Review the report through the client's eyes",
     ae: "Set up a saved column preset in Meta Ads Manager called 'Weekly Report'. Then build last week's one page report for one client using the structure above.",
     mgr: "Review Doreen's one page report. Mark anything a client would not understand without help, and rewrite the headline sentence if it does not lead with the client's goal."
   }
@@ -357,6 +362,8 @@ CPA = 200 ÷ (1,000 × 0.01 × 0.05) = 200 ÷ 0.5 = <b>KES 400</b></div>
 <div class="tip"><strong>The diagnosis habit</strong>Before you say "performance dropped", say which of the three moved: CPM, CTR or CVR. That one sentence turns a complaint into a diagnosis.</div>
 `,
   homework: {
+    aeTask: "Diagnose a change in cost per result",
+    mgrTask: "Turn the diagnosis into one action",
     ae: "Take one campaign where cost per result changed in the last two weeks. Write down CPM, CTR and CVR for both weeks and name which one caused the change.",
     mgr: "Read Doreen's diagnosis. Ask one question: what would we do differently because of this? Write the answer as one action."
   }
@@ -407,6 +414,8 @@ Budget needed = 180,000 ÷ 20 = <b>KES 9,000 per day</b> from now on</div>
 <p>Always consider <b>quality</b>, not just cost. A KES 900 lead that becomes a customer beats a KES 300 lead that never answers the phone.</p>
 `,
   homework: {
+    aeTask: "Run a pacing check on every client",
+    mgrTask: "Decide what to tell the client with the biggest gap",
     ae: "Build a pacing check for every active client: budget, spend so far, burn rate, projected spend, and daily budget needed. Flag anyone projected to be more than 10% over or under.",
     mgr: "Pick the client with the biggest pacing gap. Decide what you would tell them and whether the plan should change."
   }
@@ -456,6 +465,8 @@ A: 70,000 ÷ 600 = 117 · B: 30,000 ÷ 1,500 = 20 → <b>137 results</b>, same b
 </ul>
 `,
   homework: {
+    aeTask: "Write a What, Why, Next update",
+    mgrTask: "Rehearse a 60 second client update",
     ae: "Write the What happened, Why, What next for one client's last week. Maximum five sentences.",
     mgr: "Turn Doreen's five sentences into a 60 second verbal update you could give the client on a call. Practise it once out loud."
   }
@@ -509,6 +520,8 @@ A: 70,000 ÷ 600 = 117 · B: 30,000 ÷ 1,500 = 20 → <b>137 results</b>, same b
 <p>Always attach a number: "An extra KES 50,000 at the current cost per lead should bring about 60 more leads."</p>
 `,
   homework: {
+    aeTask: "Prepare and brief a client call",
+    mgrTask: "Run a practice 10 minute client update",
     ae: "Prepare the numbers and a one page report for an upcoming client call, then brief Kareen in 5 minutes.",
     mgr: "Run the 10 minute update in a practice session using Doreen's report. Note one question you found hard to answer."
   }
@@ -1152,8 +1165,8 @@ function lesson(id){
 
     <h2>Homework</h2>
     <div class="homework">
-      <div class="card"><h3>Doreen</h3><p style="margin:0">${l.homework.ae}</p></div>
-      <div class="card"><h3>Kareen</h3><p style="margin:0">${l.homework.mgr}</p></div>
+      <div class="card"><div class="kicker">Doreen</div><h3>${l.homework.aeTask}</h3><p style="margin:0">${l.homework.ae}</p></div>
+      <div class="card"><div class="kicker">Kareen</div><h3>${l.homework.mgrTask}</h3><p style="margin:0">${l.homework.mgr}</p></div>
     </div>
 
     <div class="quiz-intro" id="quizTop">
