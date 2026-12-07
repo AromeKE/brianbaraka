@@ -112,8 +112,13 @@
   .pager{display:flex;justify-content:space-between;gap:12px;margin-top:36px;flex-wrap:wrap}
   .back{display:block;width:max-content;margin-bottom:16px;font-size:14px;text-decoration:none;color:var(--ink)}
   .back:hover{color:var(--red-text)}
-  footer{color:var(--muted);font-size:13px;text-align:center;padding:10px 0 44px}
-  footer b{font-family:Poppins,sans-serif;font-weight:900;color:var(--ink);letter-spacing:-0.02em}
+  footer.site{padding:0 20px 44px}
+  footer.site .inner{max-width:820px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;border-top:2px solid var(--ink);padding-top:18px;font-size:13px;color:var(--muted)}
+  footer.site .brand-f{font-family:Poppins,sans-serif;font-weight:900;font-size:16px;color:var(--ink);letter-spacing:-0.02em}
+  footer.site .internal{display:inline-flex;align-items:center;gap:8px;background:#fff;border:var(--b);border-radius:999px;padding:5px 14px;font-weight:600;color:var(--ink);box-shadow:3px 3px 0 var(--ink)}
+  footer.site .internal::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--red)}
+  footer.site .note{flex-basis:100%;margin:0;font-size:12px}
+  @media (max-width:560px){ footer.site .inner{flex-direction:column;align-items:flex-start} }
   @media (max-width:560px){ .nav-pill nav a.link{display:none} .card,.q{padding:18px} }
   /* takeaways, downloads, links */
   .takeaways{background:var(--ink);color:#fff;border-radius:24px;padding:22px 26px;margin:24px 0;box-shadow:6px 6px 0 var(--yellow)}
@@ -180,7 +185,11 @@
   </div>
 </header>
 <main><div class="wrap" id="app"></div></main>
-<footer><b>Brian Baraka<span class="dot">.</span></b> · Performance Reporting Bootcamp · For internal training use</footer>
+<footer class="site"><div class="inner">
+  <span class="brand-f">Brian Baraka<span class="dot">.</span></span>
+  <span class="internal">Internal training for the Daraja Plus team</span>
+  <p class="note">Prepared for Kareen and Doreen at Daraja Plus. Please do not share outside the team. Client names in the case studies are fictional.</p>
+</div></footer>
 
 <script>
 
@@ -1080,7 +1089,7 @@ function home(){
   }).join('');
   const passed = LESSONS.filter(l => scores[l.id] !== undefined && scores[l.id] / l.quiz.length * 100 >= CONFIG.PASS_MARK).length;
   app.innerHTML = `
-    <span class="eyebrow">Training programme</span>
+    <span class="eyebrow">Daraja Plus internal training</span>
     <h1>Performance reporting, <span class="hl">made simple</span><span class="dot">.</span></h1>
     <p class="lede">Six short lessons on running ad reports, understanding what the numbers mean, and turning them into recommendations clients trust.</p>
     ${L ? `<div class="progress-strip"><div><b>${esc(L.name)}</b>, you have passed <b>${passed} of ${LESSONS.length}</b> lessons.</div><div class="bar"><span style="width:${passed / LESSONS.length * 100}%"></span></div></div>` : ''}
