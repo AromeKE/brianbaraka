@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Performance Reporting Bootcamp | Brian Baraka</title>
+<title>Daraja Plus Reporting Training | Brian Baraka</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -175,6 +175,13 @@
   .res-sent{font-size:14px;margin:0;font-weight:600}
   .quiz-intro h2{margin:12px 0 8px}
   .opt > span:last-child{flex:1}
+  .intro{max-width:640px;margin:0 0 6px}
+  .outcomes{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin:26px 0 30px}
+  .outcome{display:flex;flex-direction:column;gap:4px;background:#fff;border:var(--b);border-radius:20px;padding:16px 18px;box-shadow:4px 4px 0 var(--ink)}
+  .outcome:nth-child(1){box-shadow:4px 4px 0 var(--red)} .outcome:nth-child(2){box-shadow:4px 4px 0 var(--blue)} .outcome:nth-child(3){box-shadow:4px 4px 0 var(--yellow)}
+  .outcome .o-num{font-family:Poppins,sans-serif;font-weight:900;font-size:13px;color:var(--muted)}
+  .outcome b{font-family:Poppins,sans-serif;font-weight:800;font-size:17px;letter-spacing:-0.01em}
+  .outcome span:last-child{color:var(--muted);font-size:14px}
 </style>
 </head>
 <body>
@@ -1090,14 +1097,20 @@ function home(){
   const passed = LESSONS.filter(l => scores[l.id] !== undefined && scores[l.id] / l.quiz.length * 100 >= CONFIG.PASS_MARK).length;
   app.innerHTML = `
     <span class="eyebrow">Daraja Plus internal training</span>
-    <h1>Performance reporting, <span class="hl">made simple</span><span class="dot">.</span></h1>
-    <p class="lede">Six short lessons on running ad reports, understanding what the numbers mean, and turning them into recommendations clients trust.</p>
+    <h1>Welcome, <span class="hl">Kareen and Doreen</span><span class="dot">.</span></h1>
+    <p class="lede">This training will help you run better reports for Daraja Plus clients. You will learn how to pull clean numbers from Meta, Google Ads and GA4, understand what those numbers are telling you, and turn them into clear recommendations a client can say yes to.</p>
+    <p class="intro">Each lesson takes about 10 minutes to read before we meet. We then work through it together on real client accounts. Doreen leads on pulling and preparing the data. Kareen leads on reading the story and presenting it to clients.</p>
+    <div class="outcomes">
+      <div class="outcome"><span class="o-num">01</span><b>Pull clean reports</b><span>The right numbers, from the right place, every week.</span></div>
+      <div class="outcome"><span class="o-num">02</span><b>Explain what changed</b><span>Find out why results went up or down, in plain words.</span></div>
+      <div class="outcome"><span class="o-num">03</span><b>Recommend the next step</b><span>Give clients a clear action, a number and a date.</span></div>
+    </div>
     ${L ? `<div class="progress-strip"><div><b>${esc(L.name)}</b>, you have passed <b>${passed} of ${LESSONS.length}</b> lessons.</div><div class="bar"><span style="width:${passed / LESSONS.length * 100}%"></span></div></div>` : ''}
 
     <div class="card">
       <h3 style="margin-top:0">How to use this site</h3>
       <ol>
-        <li><b>Before each session:</b> read the lesson and its key takeaways (about 10 minutes).</li>
+        <li><b>Before each session:</b> read the lesson and the 5 points to remember (about 10 minutes).</li>
         <li><b>In the session:</b> we work through it together on real accounts.</li>
         <li><b>After the session:</b> do the homework, then take the quiz. Use the downloads at work.</li>
       </ol>
@@ -1112,10 +1125,10 @@ function home(){
 
     <h2>When we cover each lesson</h2>
     <div class="table-scroll"><table>
-      <tr><th>Week</th><th>Sessions</th><th>Focus</th></tr>
-      <tr><td>Week 1</td><td>Lessons 1 and 2</td><td>Know the numbers and pull clean reports</td></tr>
-      <tr><td>Week 2</td><td>Lessons 3 and 4</td><td>Find why results changed and keep spend on track</td></tr>
-      <tr><td>Week 3</td><td>Lessons 5 and 6</td><td>Turn numbers into next steps and present to clients</td></tr>
+      <tr><th>When</th><th>What we cover</th></tr>
+      <tr><td>Tuesday 8 December, 12pm</td><td>Lesson 1: Know which numbers matter</td></tr>
+      <tr><td>Until the office closes on 16 December</td><td>We continue in order, as far as we get</td></tr>
+      <tr><td>January</td><td>The remaining lessons. Dates to be confirmed</td></tr>
     </table></div>`;
 }
 
