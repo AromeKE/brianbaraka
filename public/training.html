@@ -194,7 +194,7 @@ const LESSONS = [
 /* ---------------- LESSON 1 ---------------- */
 {
   id: 1,
-  title: "The funnel and the metrics that matter",
+  title: "Know which numbers matter",
   summary: "What each number means, which ones clients actually care about, and why tracking comes first.",
   goals: [
     "Explain the three stages of the funnel in plain English",
@@ -203,7 +203,7 @@ const LESSONS = [
     "Spot when tracking is broken before you trust a report"
   ],
   body: `
-<h2>1. The funnel: how people become customers</h2>
+<h2>1. See how people become customers</h2>
 <p>Every campaign moves people through three stages. Each stage has its own job and its own metrics. Judging an awareness campaign on sales, or a sales campaign on likes, is the most common beginner mistake.</p>
 <div class="table-scroll"><table>
 <tr><th>Stage</th><th>What is happening</th><th>Main metrics</th></tr>
@@ -212,7 +212,7 @@ const LESSONS = [
 <tr><td><b>Conversion</b></td><td>People take the action the client pays for</td><td>Leads, Purchases, Calls, CVR, CPA (cost per result), ROAS</td></tr>
 </table></div>
 
-<h2>2. The core metrics in plain English</h2>
+<h2>2. Learn the 9 key numbers</h2>
 <div class="table-scroll"><table>
 <tr><th>Metric</th><th>Plain meaning</th><th>Formula</th></tr>
 <tr><td><b>Impressions</b></td><td>How many times the ad was shown</td><td>Counted by the platform</td></tr>
@@ -233,12 +233,12 @@ CPC = 20,000 ÷ 4,000 = <b>KES 5</b><br>
 CVR = 80 ÷ 4,000 × 100 = <b>2%</b><br>
 CPL = 20,000 ÷ 80 = <b>KES 250</b></div>
 
-<h2>3. Useful metrics vs vanity metrics</h2>
+<h2>3. Spot numbers that only look good</h2>
 <p>A <b>vanity metric</b> looks good on a slide but does not tell the client whether their money worked. Likes, followers, and impressions on their own are vanity metrics for a campaign that was meant to drive leads or sales.</p>
 <p>A <b>useful metric</b> connects directly to the client's business goal. Ask: <i>"If this number doubled, would the client make more money or hit their goal?"</i> If the answer is no, it is not the headline.</p>
-<div class="tip"><strong>Rule of thumb</strong>Lead every report with the metric that matches the campaign objective. Supporting metrics come after, to explain why.</div>
+<div class="tip"><strong>Simple test</strong>Lead every report with the metric that matches the campaign objective. Supporting metrics come after, to explain why.</div>
 
-<h2>4. Tracking comes first</h2>
+<h2>4. Check tracking first</h2>
 <p>A report is only as good as the tracking behind it. Before you analyse anything, check these three things:</p>
 <ul>
 <li><b>Meta Pixel and Conversions API:</b> in Events Manager, are the key events (Lead, Purchase) firing, and are they firing once, not twice?</li>
@@ -258,7 +258,7 @@ CPL = 20,000 ÷ 80 = <b>KES 250</b></div>
 /* ---------------- LESSON 2 ---------------- */
 {
   id: 2,
-  title: "Pulling a clean report",
+  title: "Pull a clean report",
   summary: "The settings to check before every export, UTM hygiene, and a simple weekly report template.",
   goals: [
     "Export data from Meta, Google Ads and GA4 with the right settings",
@@ -267,7 +267,7 @@ CPL = 20,000 ÷ 80 = <b>KES 250</b></div>
     "Produce a one page weekly report a client can read in two minutes"
   ],
   body: `
-<h2>1. The five checks before every export</h2>
+<h2>1. Check 5 settings before you export</h2>
 <p>Most reporting errors come from settings, not maths. Check these every single time:</p>
 <ol>
 <li><b>Date range:</b> use complete periods (for example Monday to Sunday) and compare to the same length period before it.</li>
@@ -277,7 +277,7 @@ CPL = 20,000 ÷ 80 = <b>KES 250</b></div>
 <li><b>Objective mix:</b> do not add awareness and conversion campaigns into one total. Report them separately.</li>
 </ol>
 
-<h2>2. Where to find the data</h2>
+<h2>2. Find the data in each platform</h2>
 <div class="table-scroll"><table>
 <tr><th>Platform</th><th>Where</th><th>What to pull</th></tr>
 <tr><td><b>Meta Ads Manager</b></td><td>Campaigns tab, then Reports or Export</td><td>Spend, Reach, Impressions, Frequency, CPM, Link clicks, CTR (link), CPC (link), Results, Cost per result. Use Breakdown for age, gender, placement.</td></tr>
@@ -285,7 +285,7 @@ CPL = 20,000 ÷ 80 = <b>KES 250</b></div>
 <tr><td><b>GA4</b></td><td>Reports, then Acquisition, then Traffic acquisition</td><td>Sessions, Engaged sessions, Key events by Session source / medium and Session campaign.</td></tr>
 </table></div>
 
-<h2>3. UTM links: tell GA4 where visitors came from</h2>
+<h2>3. Tag every link so GA4 knows the source</h2>
 <p>A UTM is a tag added to the end of a link. Without it, visits from WhatsApp, email or some ads show up in GA4 as <code>(direct) / (none)</code>, which means "we have no idea".</p>
 <div class="formula">https://example.co.ke/offer?utm_source=facebook&utm_medium=paid_social&utm_campaign=dec_promo</div>
 <ul>
@@ -295,7 +295,7 @@ CPL = 20,000 ÷ 80 = <b>KES 250</b></div>
 </ul>
 <div class="tip"><strong>Naming rule</strong>Always lowercase, no spaces, underscores between words. "Facebook" and "facebook" show up in GA4 as two different sources.</div>
 
-<h2>4. The one page weekly report</h2>
+<h2>4. Write a one page weekly report</h2>
 <p>A client should understand the week in under two minutes. Use this structure:</p>
 <ol>
 <li><b>Headline:</b> one sentence on the result that matters most. <i>"Leads up 18% to 212 at KES 640 each."</i></li>
@@ -305,7 +305,7 @@ CPL = 20,000 ÷ 80 = <b>KES 250</b></div>
 <li><b>Next steps:</b> two or three specific actions for next week.</li>
 </ol>
 
-<h2>5. Common mistakes</h2>
+<h2>5. Avoid these common mistakes</h2>
 <ul>
 <li><b>Adding up reach across campaigns.</b> Reach counts people, and the same person can be in several campaigns. Pull combined reach at account level instead.</li>
 <li><b>Comparing different lengths of time</b> (4 days vs 7 days).</li>
@@ -324,7 +324,7 @@ CPL = 20,000 ÷ 80 = <b>KES 250</b></div>
 /* ---------------- LESSON 3 ---------------- */
 {
   id: 3,
-  title: "Reading the numbers: diagnosing performance",
+  title: "Find out why results changed",
   summary: "One simple formula that explains every rise or fall in cost per result.",
   goals: [
     "Use the metric tree to find where a problem is",
@@ -332,7 +332,7 @@ CPL = 20,000 ÷ 80 = <b>KES 250</b></div>
     "Avoid overreacting to one bad day"
   ],
   body: `
-<h2>1. The metric tree</h2>
+<h2>1. Use one formula to find the problem</h2>
 <p>Every shilling spent passes through three steps: the ad is <b>shown</b>, someone <b>clicks</b>, someone <b>converts</b>. Each step has a metric. If cost per result goes up, one of these three got worse.</p>
 <div class="formula">CPA = CPM ÷ (1,000 × CTR × CVR)<br><br>
 (write CTR and CVR as decimals: 1% = 0.01, 4% = 0.04)<br><br>
@@ -346,20 +346,20 @@ CPA = 200 ÷ (1,000 × 0.01 × 0.05) = 200 ÷ 0.5 = <b>KES 400</b></div>
 <tr><td><b>CVR went down</b></td><td>After the click</td><td>Slow or broken landing page, long form, weak offer, broken tracking</td><td>Test the page on a phone, shorten the form, check tracking</td></tr>
 </table></div>
 
-<h2>2. Two problems beginners mix up</h2>
-<h3>Creative fatigue</h3>
+<h2>2. Tell tired ads from a tired audience</h2>
+<h3>Tired ads (creative fatigue)</h3>
 <p>The same ad has run too long. Signs: <b>frequency rising</b>, <b>CTR falling</b>, CPM creeping up, all on the same ad. Fix: new creative.</p>
-<h3>Audience saturation</h3>
+<h3>Tired audience (audience saturation)</h3>
 <p>You have already reached most of the people in the audience. Signs: <b>reach stops growing</b> while frequency keeps climbing, even across different ads. Fix: broaden or add new audiences.</p>
 
-<h2>3. Do not panic over one day</h2>
+<h2>3. Don't react to one bad day</h2>
 <ul>
 <li>Look at <b>3 to 7 day trends</b>, not single days. Daily numbers jump around.</li>
 <li>Small numbers are unreliable. A change from 4 leads to 2 leads is not a 50% crisis.</li>
 <li>When results suddenly drop to zero, <b>check tracking first</b>. It is often a broken pixel or form, not a broken campaign.</li>
 <li>Change <b>one thing at a time</b>, so you know what worked.</li>
 </ul>
-<div class="tip"><strong>The diagnosis habit</strong>Before you say "performance dropped", say which of the three moved: CPM, CTR or CVR. That one sentence turns a complaint into a diagnosis.</div>
+<div class="tip"><strong>Do this every time</strong>Before you say "performance dropped", say which of the three moved: CPM, CTR or CVR. That one sentence turns a complaint into a diagnosis.</div>
 `,
   homework: {
     aeTask: "Diagnose a change in cost per result",
@@ -372,7 +372,7 @@ CPA = 200 ÷ (1,000 × 0.01 × 0.05) = 200 ÷ 0.5 = <b>KES 400</b></div>
 /* ---------------- LESSON 4 ---------------- */
 {
   id: 4,
-  title: "Pacing, budgets and benchmarks",
+  title: "Keep spend on track",
   summary: "Keep spend on track, scale without breaking campaigns, and compare results fairly.",
   goals: [
     "Calculate burn rate and projected month end spend",
@@ -381,7 +381,7 @@ CPA = 200 ÷ (1,000 × 0.01 × 0.05) = 200 ÷ 0.5 = <b>KES 400</b></div>
     "Use benchmarks without misleading the client"
   ],
   body: `
-<h2>1. Pacing: are we on track to spend the budget?</h2>
+<h2>1. Check if spend is on track</h2>
 <div class="formula">Daily burn rate = Spend so far ÷ Days passed<br>
 Projected spend = Daily burn rate × Days in the month<br>
 Daily budget needed = Budget left ÷ Days left</div>
@@ -389,23 +389,23 @@ Daily budget needed = Budget left ÷ Days left</div>
 Burn rate = 120,000 ÷ 10 = KES 12,000 per day<br>
 Projected = 12,000 × 30 = <b>KES 360,000</b> → overspend of KES 60,000<br>
 Budget needed = 180,000 ÷ 20 = <b>KES 9,000 per day</b> from now on</div>
-<div class="tip"><strong>Habit</strong>Check pacing every Monday and around the 10th and 20th of the month. Catch overspend before the client does.</div>
+<div class="tip"><strong>When to check</strong>Check pacing every Monday and around the 10th and 20th of the month. Catch overspend before the client does.</div>
 
-<h2>2. The learning phase</h2>
+<h2>2. Give new ads time to learn</h2>
 <p>When a Meta ad set starts or is changed a lot, the system needs time to learn who converts. During learning, results are less stable. As a rough guide, an ad set needs about <b>50 results in 7 days</b> to finish learning.</p>
 <ul>
 <li>Avoid big edits during learning. Large changes to budget, audience or creative can restart it.</li>
 <li>If an ad set shows <b>"Learning limited"</b>, it is not getting enough results. Combine small ad sets, widen the audience, or optimise for an event that happens more often.</li>
 </ul>
 
-<h2>3. Scaling safely</h2>
+<h2>3. Increase budgets slowly</h2>
 <ul>
 <li>Increase budgets by about <b>15 to 20% every 2 to 3 days</b>, not by double overnight.</li>
 <li>Watch cost per result as you scale. It usually rises a little; that is normal.</li>
 <li>If a big jump is needed, duplicate the winning ad set with the new budget and keep the original running.</li>
 </ul>
 
-<h2>4. Benchmarks: compare fairly</h2>
+<h2>4. Compare results fairly</h2>
 <ol>
 <li><b>Compare with the client's own history first.</b> Last month, the same season last year.</li>
 <li><b>Then compare with similar campaigns in the same market.</b> Kenyan results differ from US or UK blog averages.</li>
@@ -424,7 +424,7 @@ Budget needed = 180,000 ÷ 20 = <b>KES 9,000 per day</b> from now on</div>
 /* ---------------- LESSON 5 ---------------- */
 {
   id: 5,
-  title: "From numbers to recommendations",
+  title: "Turn numbers into next steps",
   summary: "Turn a report into a clear story and specific next steps a client will say yes to.",
   goals: [
     "Use the three part structure: What happened, Why, What next",
@@ -432,7 +432,7 @@ Budget needed = 180,000 ÷ 20 = <b>KES 9,000 per day</b> from now on</div>
     "Translate jargon into client language"
   ],
   body: `
-<h2>1. The three part structure</h2>
+<h2>1. Tell the story in 3 parts</h2>
 <div class="table-scroll"><table>
 <tr><th>Part</th><th>Question it answers</th><th>Example</th></tr>
 <tr><td><b>What happened</b></td><td>The result, with numbers, compared to before</td><td>"Leads rose 22% to 340, and cost per lead fell 9% to KES 850."</td></tr>
@@ -440,16 +440,16 @@ Budget needed = 180,000 ÷ 20 = <b>KES 9,000 per day</b> from now on</div>
 <tr><td><b>What next</b></td><td>A specific action, with a number and a date</td><td>"From Monday we move KES 20,000 from static to video and test two new opening hooks."</td></tr>
 </table></div>
 
-<h2>2. Good recommendations vs weak ones</h2>
+<h2>2. Make every recommendation specific</h2>
 <div class="table-scroll"><table>
 <tr><th>Weak</th><th>Strong</th></tr>
 <tr><td>"We will optimise the campaigns."</td><td>"We will pause the 3 ads with cost per lead above KES 1,500 and put that budget into the top 2."</td></tr>
 <tr><td>"Engagement was good."</td><td>"The carousel had a 2.4% click rate, double the account average."</td></tr>
 <tr><td>"We should try new audiences."</td><td>"We will test a 1% lookalike of past buyers with KES 15,000 over 10 days."</td></tr>
 </table></div>
-<div class="tip"><strong>The "so what" test</strong>After every sentence in a report, ask "so what?". If the sentence does not lead to a decision or explain one, cut it or rewrite it.</div>
+<div class="tip"><strong>Ask "so what?"</strong>After every sentence in a report, ask "so what?". If the sentence does not lead to a decision or explain one, cut it or rewrite it.</div>
 
-<h2>3. Moving budget to what works</h2>
+<h2>3. Move budget to what works</h2>
 <p>The simplest high value recommendation is moving money from expensive results to cheap ones.</p>
 <div class="formula">Ad set A: CPA KES 600 · Ad set B: CPA KES 1,500 · Each spends KES 50,000<br>
 Today: 83 + 33 = <b>116 results</b><br><br>
@@ -457,7 +457,7 @@ Move KES 20,000 from B to A (if costs hold):<br>
 A: 70,000 ÷ 600 = 117 · B: 30,000 ÷ 1,500 = 20 → <b>137 results</b>, same budget</div>
 <p>In real life A's cost will rise a little as it scales, so move money in steps and watch.</p>
 
-<h2>4. Speak the client's language</h2>
+<h2>4. Use words the client understands</h2>
 <ul>
 <li>Say "people who saw the ad and clicked" before you say "CTR".</li>
 <li>Talk in leads, sales, customers and shillings.</li>
@@ -475,7 +475,7 @@ A: 70,000 ÷ 600 = 117 · B: 30,000 ÷ 1,500 = 20 → <b>137 results</b>, same b
 /* ---------------- LESSON 6 ---------------- */
 {
   id: 6,
-  title: "Presenting to clients and keeping accounts healthy",
+  title: "Present to clients with confidence",
   summary: "Run a confident client update, deliver bad news well, and spot risks and growth opportunities early.",
   goals: [
     "Run a 10 minute weekly client update",
@@ -484,7 +484,7 @@ A: 70,000 ÷ 600 = 117 · B: 30,000 ÷ 1,500 = 20 → <b>137 results</b>, same b
     "Recognise the right moment to propose more budget or services"
   ],
   body: `
-<h2>1. The 10 minute weekly update</h2>
+<h2>1. Run a 10 minute weekly client update</h2>
 <ol>
 <li><b>Headline</b> (1 min): the one result that matters most.</li>
 <li><b>Three numbers</b> (2 min): spend, results, cost per result, vs last week.</li>
@@ -492,16 +492,16 @@ A: 70,000 ÷ 600 = 117 · B: 30,000 ÷ 1,500 = 20 → <b>137 results</b>, same b
 <li><b>What we are fixing</b> (2 min): one problem and the fix already under way.</li>
 <li><b>Decision or ask</b> (3 min): what you need from the client (approval, content, feedback on lead quality).</li>
 </ol>
-<div class="tip"><strong>Roles in the room</strong>Doreen prepares the numbers and can answer detail questions. Kareen leads the story, the decision and the relationship.</div>
+<div class="tip"><strong>Who does what in the meeting</strong>Doreen prepares the numbers and can answer detail questions. Kareen leads the story, the decision and the relationship.</div>
 
-<h2>2. Delivering bad news</h2>
+<h2>2. Share bad news the right way</h2>
 <ul>
 <li><b>Say it early.</b> The client should hear it from you before they find it themselves.</li>
 <li><b>Facts, cause, fix, prevention.</b> What happened, why, what you did, how it will not happen again.</li>
 <li><b>No blame.</b> Even if the client's website caused it, describe the problem, not the person.</li>
 </ul>
 
-<h2>3. Account health: early warning signs</h2>
+<h2>3. Spot a client who may leave</h2>
 <div class="table-scroll"><table>
 <tr><th>Signal</th><th>What it may mean</th><th>Action</th></tr>
 <tr><td>Spend falling month after month</td><td>Client losing confidence or budget</td><td>Book a strategy review</td></tr>
@@ -510,7 +510,7 @@ A: 70,000 ÷ 600 = 117 · B: 30,000 ÷ 1,500 = 20 → <b>137 results</b>, same b
 <tr><td>Team hours far above the retainer</td><td>Account is unprofitable</td><td>Review scope and pricing with the client</td></tr>
 </table></div>
 
-<h2>4. When to propose more</h2>
+<h2>4. Know when to ask for more budget</h2>
 <ul>
 <li>Results have hit target <b>for several weeks</b> in a row.</li>
 <li>The budget runs out early in the month while results are good.</li>
@@ -968,7 +968,7 @@ const RESOURCES = {
 };
 
 const CHEATSHEET = `
-    <h2>Formulas</h2>
+    <h2>All the formulas</h2>
     <div class="table-scroll"><table>
       <tr><th>Metric</th><th>Formula</th></tr>
       <tr><td>Frequency</td><td class="mono">Impressions ÷ Reach</td></tr>
@@ -983,14 +983,14 @@ const CHEATSHEET = `
       <tr><td>Projected spend</td><td class="mono">Burn rate × Days in month</td></tr>
       <tr><td>Daily budget needed</td><td class="mono">Budget left ÷ Days left</td></tr>
     </table></div>
-    <h2>Diagnosis in one table</h2>
+    <h2>Find what went wrong</h2>
     <div class="table-scroll"><table>
       <tr><th>If this moved</th><th>Look at</th></tr>
       <tr><td>CPM up</td><td>Competition, season, audience size</td></tr>
       <tr><td>CTR down</td><td>The ad: fatigue, hook, audience fit</td></tr>
       <tr><td>CVR down</td><td>After the click: landing page, form, offer, tracking</td></tr>
     </table></div>
-    <h2>Ten rules</h2>
+    <h2>10 rules to always follow</h2>
     <ol>
       <li>Check tracking before you trust any number.</li>
       <li>Lead with the metric that matches the objective.</li>
@@ -1086,7 +1086,7 @@ function home(){
     ${L ? `<div class="progress-strip"><div><b>${esc(L.name)}</b>, you have passed <b>${passed} of ${LESSONS.length}</b> lessons.</div><div class="bar"><span style="width:${passed / LESSONS.length * 100}%"></span></div></div>` : ''}
 
     <div class="card">
-      <h3 style="margin-top:0">How this works</h3>
+      <h3 style="margin-top:0">How to use this site</h3>
       <ol>
         <li><b>Before each session:</b> read the lesson and its key takeaways (about 10 minutes).</li>
         <li><b>In the session:</b> we work through it together on real accounts.</li>
@@ -1095,18 +1095,18 @@ function home(){
       <p style="margin:0">Each quiz has <b>10 case studies</b>, from easy to hard. The pass mark is <b>${CONFIG.PASS_MARK}%</b>. You see the reasoning after every answer, and you can retake it as often as you like. Your first attempt is the one that counts most.</p>
     </div>
 
-    <h2>Lessons</h2>
+    <h2>Your 6 lessons</h2>
     <div class="grid">${cards}</div>
 
-    <h2>All downloads</h2>
+    <h2>Download all notes and tools</h2>
     <div class="downloads">${allDownloads()}</div>
 
-    <h2>Schedule</h2>
+    <h2>When we cover each lesson</h2>
     <div class="table-scroll"><table>
       <tr><th>Week</th><th>Sessions</th><th>Focus</th></tr>
-      <tr><td>Week 1</td><td>Lessons 1 and 2</td><td>Foundations: metrics, tracking, clean reports</td></tr>
-      <tr><td>Week 2</td><td>Lessons 3 and 4</td><td>Analysis: diagnosing performance, pacing and budgets</td></tr>
-      <tr><td>Week 3</td><td>Lessons 5 and 6</td><td>Recommendations and client presentation</td></tr>
+      <tr><td>Week 1</td><td>Lessons 1 and 2</td><td>Know the numbers and pull clean reports</td></tr>
+      <tr><td>Week 2</td><td>Lessons 3 and 4</td><td>Find why results changed and keep spend on track</td></tr>
+      <tr><td>Week 3</td><td>Lessons 5 and 6</td><td>Turn numbers into next steps and present to clients</td></tr>
     </table></div>`;
 }
 
@@ -1149,29 +1149,29 @@ function lesson(id){
     <h1>${l.title}<span class="dot">.</span></h1>
     <p class="lede">${l.summary}</p>
     <div class="card">
-      <h3 style="margin-top:0">By the end of this lesson you can</h3>
+      <h3 style="margin-top:0">After this lesson you will be able to</h3>
       <ul class="goals" style="margin:0">${l.goals.map(g => `<li>${g}</li>`).join('')}</ul>
     </div>
     <div class="takeaways">
-      <div class="kicker">Key takeaways</div>
+      <div class="kicker">Remember these 5 things</div>
       <ol>${R.takeaways.map(t => `<li>${t}</li>`).join('')}</ol>
     </div>
     ${l.body}
 
-    <h2>Notes and downloads</h2>
+    <h2>Download your notes and tools</h2>
     <div class="downloads">${R.downloads.map(dlCard).join('')}</div>
-    <h3>Go deeper</h3>
+    <h3>Learn more for free</h3>
     <ul class="links">${R.links.map(k => `<li><a href="${LINKS[k].url}" target="_blank" rel="noopener">${LINKS[k].label} ↗</a></li>`).join('')}</ul>
 
-    <h2>Homework</h2>
+    <h2>Your homework</h2>
     <div class="homework">
       <div class="card"><div class="kicker">Doreen</div><h3>${l.homework.aeTask}</h3><p style="margin:0">${l.homework.ae}</p></div>
       <div class="card"><div class="kicker">Kareen</div><h3>${l.homework.mgrTask}</h3><p style="margin:0">${l.homework.mgr}</p></div>
     </div>
 
     <div class="quiz-intro" id="quizTop">
-      <span class="eyebrow">Check your understanding</span>
-      <h2>Case study quiz</h2>
+      <span class="eyebrow">Quiz</span>
+      <h2>Test yourself: 10 questions</h2>
       <p>10 cases, from easy to hard. Pass mark ${CONFIG.PASS_MARK}%. Pick the best answer for each one.</p>
       <div id="learnerSlot">${learnerBar()}</div>
     </div>
