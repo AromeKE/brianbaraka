@@ -1,7 +1,12 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  async rewrites() {
+    return [
+      // Performance Reporting Bootcamp: clean URL for public/training.html
+      { source: "/training", destination: "/training.html" },
+    ];
+  },
 };
 
 export default nextConfig;
