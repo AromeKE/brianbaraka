@@ -143,6 +143,9 @@
   .learner-form.flash{border-color:var(--yellow);border-style:solid;box-shadow:0 0 0 4px rgba(255,214,10,.35)}
   .learner-form label{display:flex;flex-direction:column;font-size:13px;font-weight:600;gap:6px;flex:1;min-width:160px}
   .learner-form input,.learner-form select{font:inherit;font-size:15px;padding:9px 12px;border-radius:12px;border:2px solid #fff;background:#fff;color:var(--ink)}
+  .learner-form .who{flex-basis:100%;font-family:Poppins,sans-serif;font-weight:800}
+  .who-btns{display:flex;gap:10px;flex-wrap:wrap;flex-basis:100%}
+  .who-btns .btn{box-shadow:3px 3px 0 #fff;border-color:#fff}
   .learner-form .hint{flex-basis:100%;font-size:12px;margin:0;color:rgba(255,255,255,.65)}
   .learner-form .btn{box-shadow:3px 3px 0 #fff;border-color:#fff}
   /* difficulty */
@@ -309,7 +312,7 @@ CPL = 20,000 ÷ 80 = <b>KES 250</b></div>
 `,
   homework: {
     ae: "Set up a saved column preset in Meta Ads Manager called 'Weekly Report'. Then build last week's one page report for one client using the structure above.",
-    mgr: "Review the AE's one page report. Mark anything a client would not understand without help, and rewrite the headline sentence if it does not lead with the client's goal."
+    mgr: "Review Doreen's one page report. Mark anything a client would not understand without help, and rewrite the headline sentence if it does not lead with the client's goal."
   }
 },
 
@@ -355,7 +358,7 @@ CPA = 200 ÷ (1,000 × 0.01 × 0.05) = 200 ÷ 0.5 = <b>KES 400</b></div>
 `,
   homework: {
     ae: "Take one campaign where cost per result changed in the last two weeks. Write down CPM, CTR and CVR for both weeks and name which one caused the change.",
-    mgr: "Read the AE's diagnosis. Ask one question: what would we do differently because of this? Write the answer as one action."
+    mgr: "Read Doreen's diagnosis. Ask one question: what would we do differently because of this? Write the answer as one action."
   }
 },
 
@@ -454,7 +457,7 @@ A: 70,000 ÷ 600 = 117 · B: 30,000 ÷ 1,500 = 20 → <b>137 results</b>, same b
 `,
   homework: {
     ae: "Write the What happened, Why, What next for one client's last week. Maximum five sentences.",
-    mgr: "Turn the AE's five sentences into a 60 second verbal update you could give the client on a call. Practise it once out loud."
+    mgr: "Turn Doreen's five sentences into a 60 second verbal update you could give the client on a call. Practise it once out loud."
   }
 },
 
@@ -478,7 +481,7 @@ A: 70,000 ÷ 600 = 117 · B: 30,000 ÷ 1,500 = 20 → <b>137 results</b>, same b
 <li><b>What we are fixing</b> (2 min): one problem and the fix already under way.</li>
 <li><b>Decision or ask</b> (3 min): what you need from the client (approval, content, feedback on lead quality).</li>
 </ol>
-<div class="tip"><strong>Roles in the room</strong>The AE prepares the numbers and can answer detail questions. The manager leads the story, the decision and the relationship.</div>
+<div class="tip"><strong>Roles in the room</strong>Doreen prepares the numbers and can answer detail questions. Kareen leads the story, the decision and the relationship.</div>
 
 <h2>2. Delivering bad news</h2>
 <ul>
@@ -491,7 +494,7 @@ A: 70,000 ÷ 600 = 117 · B: 30,000 ÷ 1,500 = 20 → <b>137 results</b>, same b
 <div class="table-scroll"><table>
 <tr><th>Signal</th><th>What it may mean</th><th>Action</th></tr>
 <tr><td>Spend falling month after month</td><td>Client losing confidence or budget</td><td>Book a strategy review</td></tr>
-<tr><td>Slower replies, cancelled calls</td><td>Relationship cooling</td><td>Manager to manager check in</td></tr>
+<tr><td>Slower replies, cancelled calls</td><td>Relationship cooling</td><td>Kareen checks in with the client's senior contact</td></tr>
 <tr><td>"Another agency says they can do it cheaper"</td><td>Client is shopping around</td><td>Show results in business terms, offer a fair test</td></tr>
 <tr><td>Team hours far above the retainer</td><td>Account is unprofitable</td><td>Review scope and pricing with the client</td></tr>
 </table></div>
@@ -506,8 +509,8 @@ A: 70,000 ÷ 600 = 117 · B: 30,000 ÷ 1,500 = 20 → <b>137 results</b>, same b
 <p>Always attach a number: "An extra KES 50,000 at the current cost per lead should bring about 60 more leads."</p>
 `,
   homework: {
-    ae: "Prepare the numbers and a one page report for an upcoming client call, then brief the manager in 5 minutes.",
-    mgr: "Run the 10 minute update in a practice session using the AE's report. Note one question you found hard to answer."
+    ae: "Prepare the numbers and a one page report for an upcoming client call, then brief Kareen in 5 minutes.",
+    mgr: "Run the 10 minute update in a practice session using Doreen's report. Note one question you found hard to answer."
   }
 }
 ];
@@ -579,8 +582,8 @@ const QUIZZES = {
 /* ---------- LESSON 2: Pulling a clean report ---------- */
 2: [
   { level: "easy",
-    scenario: "It is Thursday. An AE compares Monday to Thursday this week with all seven days of last week and reports that conversions dropped 40%.",
-    ask: "What should they do?",
+    scenario: "It is Thursday. Doreen compares Monday to Thursday this week with all seven days of last week and reports that conversions dropped 40%.",
+    ask: "What should she do?",
     options: ["Send it, the drop is real", "Compare Monday to Thursday this week with Monday to Thursday last week", "Multiply this week's numbers by two", "Wait until next month to report"], answer: 1,
     why: "Four days will almost always have fewer conversions than seven. Always compare periods of the same length and, ideally, the same days of the week." },
   { level: "easy",
@@ -594,7 +597,7 @@ const QUIZZES = {
     options: ["utm_source=Facebook&utm_medium=Paid Social&utm_campaign=December Promo", "utm_source=facebook&utm_medium=paid_social&utm_campaign=dec_promo", "utm_source=FB&utm_medium=ads&utm_campaign=Promo!!", "source=facebook&medium=paid&campaign=dec"], answer: 1,
     why: "Lowercase, no spaces, underscores, and the standard utm_ prefixes. Capitals and spaces create duplicate or broken rows in GA4, and tags without the utm_ prefix are ignored." },
   { level: "medium",
-    scenario: "An AE reports three Kilele Fitness campaigns reached 50,000, 40,000 and 30,000 people, and writes “Total reach: 120,000”.",
+    scenario: "Doreen reports three Kilele Fitness campaigns reached 50,000, 40,000 and 30,000 people, and writes “Total reach: 120,000”.",
     ask: "What is wrong?",
     options: ["Nothing, that is the correct total", "Reach cannot be added up because the same people may have seen more than one campaign; pull combined reach at account level", "The total should be the average, 40,000", "Reach should be reported as impressions instead"], answer: 1,
     why: "Reach counts unique people. Someone who saw two campaigns is counted in both, so adding them double counts. Pull combined reach at account or combined level." },
@@ -614,7 +617,7 @@ const QUIZZES = {
     options: ["Increase the bid so it converts", "Add negative keywords such as “free” and “government” so the ads stop showing for these searches", "Pause the whole campaign", "Nothing, search terms do not matter"], answer: 1,
     why: "These people want something free, not a paid installation. Negative keywords block irrelevant searches. Checking the search terms report weekly is one of the fastest ways to stop wasted spend." },
   { level: "hard",
-    scenario: "Kilele Fitness has three campaigns. A: spend KES 10,000, 1,000 clicks. B: spend KES 4,000, 200 clicks. C: spend KES 3,000, 100 clicks. The AE averages the three CPCs (10, 20 and 30) and reports a blended CPC of KES 20.",
+    scenario: "Kilele Fitness has three campaigns. A: spend KES 10,000, 1,000 clicks. B: spend KES 4,000, 200 clicks. C: spend KES 3,000, 100 clicks. Doreen averages the three CPCs (10, 20 and 30) and reports a blended CPC of KES 20.",
     ask: "What is the correct blended CPC?",
     options: ["KES 20", "About KES 13", "KES 60", "KES 15"], answer: 1,
     why: "Never average averages. Blended CPC = total spend ÷ total clicks = 17,000 ÷ 1,300 ≈ KES 13.08. Averaging the three CPCs gives each campaign equal weight even though A had most of the spend and clicks." },
@@ -624,7 +627,7 @@ const QUIZZES = {
     options: ["Nothing, it is the average cost of all results", "It adds video views and leads together as if they were the same thing, so the number means nothing", "It should be shown as CPM instead", "It is correct but should be rounded"], answer: 1,
     why: "“Result” means something different in each campaign. A ThruPlay might cost KES 2 and a lead KES 600, so a combined figure hides both. Report each objective separately." },
   { level: "hard",
-    scenario: "Last month's Nuru Bank report used a 7 day click, 1 day view attribution setting. This month, the AE pulled data with 1 day click only, and conversions are down 25%.",
+    scenario: "Last month's Nuru Bank report used a 7 day click, 1 day view attribution setting. This month, Doreen pulled data with 1 day click only, and conversions are down 25%.",
     ask: "What is the right conclusion?",
     options: ["Performance fell 25%, pause the weakest ads", "The narrower attribution setting counts fewer conversions, so pull this month again with the same setting before drawing any conclusion", "Meta is under reporting this month", "1 day click is always more accurate, so last month was wrong"], answer: 1,
     why: "A shorter attribution window credits fewer conversions to the ads, even if nothing changed. Changing settings between reports creates fake drops or fake wins. Keep the setting fixed." }
@@ -638,7 +641,7 @@ const QUIZZES = {
     options: ["Creative fatigue: people have seen it too often and stopped clicking", "The landing page is broken", "The budget is too high", "The pixel is double counting"], answer: 0,
     why: "Frequency up and CTR down on the same ad is the classic sign of creative fatigue. The fix is new creative, not more budget." },
   { level: "easy",
-    scenario: "On Monday, a Nuru Bank campaign that usually gets about 8 leads a day got only 1. The manager wants to pause it immediately.",
+    scenario: "On Monday, a Nuru Bank campaign that usually gets about 8 leads a day got only 1. Kareen wants to pause it immediately.",
     ask: "What is the best response?",
     options: ["Pause it now to save money", "Double the budget to recover", "Check that tracking and the form are working, then judge on the 3 to 7 day trend before changing anything", "Change the audience, creative and budget at once"], answer: 2,
     why: "One day is too small to judge, and a sudden drop to almost zero is often a tracking or form problem. Rule out the technical cause first, then look at the trend." },
@@ -687,7 +690,7 @@ const QUIZZES = {
 /* ---------- LESSON 4: Pacing, budgets and benchmarks ---------- */
 4: [
   { level: "easy",
-    scenario: "A Kilele Fitness ad set is performing very well on KES 5,000 a day. The AE wants to raise it to KES 10,000 tonight.",
+    scenario: "A Kilele Fitness ad set is performing very well on KES 5,000 a day. Doreen wants to raise it to KES 10,000 tonight.",
     ask: "What is the best approach?",
     options: ["Double it tonight, results will double too", "Increase by about 20% every 2 to 3 days, or duplicate the ad set at the higher budget", "Leave it alone forever", "Turn it off and start a new campaign"], answer: 1,
     why: "Large sudden budget jumps can push the ad set back into learning and raise costs. Gradual increases, or a duplicate at the new budget, protect what is working." },
@@ -751,7 +754,7 @@ const QUIZZES = {
     options: ["“CTR halved week on week due to declining creative relevance.”", "“Half as many people who saw the ad clicked on it this week, so we are replacing the ad design on Thursday.”", "“Our link click through rate is below benchmark.”", "“Don't worry about CTR, it is a vanity metric.”"], answer: 1,
     why: "It explains the metric in everyday words, gives the size of the change, and comes with the fix and a date." },
   { level: "easy",
-    scenario: "An AE's report ends with: “Recommendation: improve targeting to get better results.”",
+    scenario: "Doreen's report ends with: “Recommendation: improve targeting to get better results.”",
     ask: "What is missing?",
     options: ["Nothing, it is clear", "A specific action, a number and a timeline, for example which audience to test, with how much budget, for how long", "More technical terms", "A longer explanation of how targeting works"], answer: 1,
     why: "A client cannot approve or measure “improve targeting”. A strong recommendation names exactly what will change, how much it costs and when you will know if it worked." },
@@ -821,11 +824,11 @@ const QUIZZES = {
     why: "A cheap lead that never books is not cheaper. Moving the conversation to cost per booking shows real business value, and offering a test shows confidence." },
   { level: "medium",
     scenario: "The Mavuno Foods retainer covers 40 hours a month. For three months in a row, the team has spent about 65 hours.",
-    ask: "What should the manager do?",
+    ask: "What should Kareen do?",
     options: ["Keep absorbing the extra hours to keep the client happy", "Review the scope with the client: either agree a higher fee or agree which work to stop", "Quietly reduce the quality of work", "Stop replying to the client's extra requests"], answer: 1,
     why: "The account is losing money every month. A clear, friendly scope conversation fixes it. Absorbing hours silently is not sustainable." },
   { level: "medium",
-    scenario: "On a Nuru Bank call, the client asks how many leads came from the 25 to 34 age group last week. Neither the manager nor the AE has the number ready.",
+    scenario: "On a Nuru Bank call, the client asks how many leads came from the 25 to 34 age group last week. Neither Kareen nor Doreen has the number ready.",
     ask: "What is the best response?",
     options: ["Guess a number that sounds right", "“Good question. We'll pull that breakdown and send it to you by 3pm today.”", "“That data isn't available.”", "Change the subject"], answer: 1,
     why: "Never guess numbers on a call. A specific follow up time keeps trust. Then deliver on time, ideally early." },
@@ -1014,23 +1017,35 @@ const store = {
 const learner = () => store.get(LKEY, null);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 
+const PEOPLE = { 'Kareen': 'Country Manager', 'Doreen': 'Account Executive' };
 function learnerBar(){
   const L = learner();
-  if(L) return `<div class="learner">Answering as <b>${esc(L.name)}</b> (${esc(L.role)}) · <a href="#" id="changeName">Change</a></div>`;
+  if(L) return `<div class="learner">Answering as <b>${esc(L.name)}</b> · <a href="#" id="changeName">Not you?</a></div>`;
   return `<div class="learner-form" id="learnerForm">
-    <label>Your name<input id="lname" type="text" autocomplete="name" placeholder="e.g. Kareen"></label>
-    <label>Your role<select id="lrole"><option>Account Executive</option><option>Country Manager</option><option>Other</option></select></label>
-    <button class="btn primary" id="saveName" type="button">Start</button>
-    <p class="hint">Your name is saved on this device so your trainer can see your results.</p>
+    <span class="who">Who is taking this quiz?</span>
+    <div class="who-btns">${Object.keys(PEOPLE).map(n => `<button class="btn" type="button" data-person="${n}">${n}</button>`).join('')}
+      <button class="btn" type="button" data-person="other">Someone else</button></div>
+    <label id="otherWrap" style="display:none">Your name<input id="lname" type="text" autocomplete="name"></label>
+    <button class="btn primary" id="saveName" type="button" style="display:none">Start</button>
+    <p class="hint">Your choice is saved on this device so Brian can see your results.</p>
   </div>`;
 }
 function wireLearner(onChange){
+  document.querySelectorAll('[data-person]').forEach(b => b.addEventListener('click', () => {
+    const n = b.dataset.person;
+    if(n === 'other'){
+      document.getElementById('otherWrap').style.display = 'flex';
+      document.getElementById('saveName').style.display = 'inline-block';
+      document.getElementById('lname').focus();
+      return;
+    }
+    store.set(LKEY, { name: n, role: PEOPLE[n] }); onChange();
+  }));
   const save = document.getElementById('saveName');
   if(save) save.addEventListener('click', () => {
     const name = document.getElementById('lname').value.trim();
     if(!name){ document.getElementById('lname').focus(); return; }
-    store.set(LKEY, { name, role: document.getElementById('lrole').value });
-    onChange();
+    store.set(LKEY, { name, role: 'Other' }); onChange();
   });
   const ch = document.getElementById('changeName');
   if(ch) ch.addEventListener('click', e => { e.preventDefault(); try{ localStorage.removeItem(LKEY); }catch(_){} onChange(); });
@@ -1137,8 +1152,8 @@ function lesson(id){
 
     <h2>Homework</h2>
     <div class="homework">
-      <div class="card"><h3>Account Executive</h3><p style="margin:0">${l.homework.ae}</p></div>
-      <div class="card"><h3>Manager</h3><p style="margin:0">${l.homework.mgr}</p></div>
+      <div class="card"><h3>Doreen</h3><p style="margin:0">${l.homework.ae}</p></div>
+      <div class="card"><h3>Kareen</h3><p style="margin:0">${l.homework.mgr}</p></div>
     </div>
 
     <div class="quiz-intro" id="quizTop">
@@ -1172,7 +1187,6 @@ function lesson(id){
           const f = document.getElementById('learnerForm');
           f.classList.add('flash'); f.scrollIntoView({ behavior: 'smooth', block: 'center' });
           setTimeout(() => f.classList.remove('flash'), 1200);
-          document.getElementById('lname').focus();
           return;
         }
         if(started === null) started = Date.now();
